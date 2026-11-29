@@ -19,7 +19,7 @@
 
 <br>
 
-EnderBot has been running on Discord since 2017. Players summon and trade anime character cards, clear dungeons, raise pets, farm, craft and run their own shops, all with slash commands inside the server they already use. It is free to play and maintained by [VSK Studio](https://vskstudio.fr) in France.
+EnderBot has been running on Discord since 2017. Players summon and trade anime character cards, clear dungeons, raise pets, farm, craft and run their own shops, all with slash commands inside the server they already use. It is free to play.
 
 ### Open source
 
